@@ -1,90 +1,49 @@
-# HackerRank Practice Repository 🚀
+<div align="center">
 
-This repository contains my **solutions to HackerRank problems** that I solve regularly to improve my **problem-solving skills**, **logic building**, and **coding confidence**.
+# 🧠 Coding Solutions
 
-The main goal of this repository is:
+![Total Solved](https://img.shields.io/badge/Total_Solved-1-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-12--11--2026-green?style=for-the-badge)
 
-* To **help freshers** understand problem-solving approaches
-* To **track my own learning progress**
-* To get **suggestions and feedback from developers** to improve and move to an advanced level
+> 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
----
-
-## 📚 What You’ll Find Here
-
-* ✅ Solutions to HackerRank problems
-* ✅ Well-structured and readable code
-* ✅ Problems categorized by:
-
-  * Data Structures
-  * Algorithms
-  * Python / C / Java (based on what I practice)
-* ✅ Beginner-friendly logic explanations (where possible)
+</div>
 
 ---
 
-## 🎯 Who Can Use This Repository?
+## 📊 Stats
 
-* 🧑‍🎓 **Freshers & Students** – Learn how to approach coding problems
-* 💻 **Beginners** – Understand logic step by step
-* 🧠 **Self-learners** – Improve consistency in coding practice
-* 👨‍💻 **Developers** – Review and suggest better approaches
+| Difficulty | Solved |
+|:---:|:---:|
+| 🟢 Easy | **0** |
+| 🟡 Medium | **1** |
+| 🔴 Hard | **0** |
+| **Total** | **1** |
 
----
+## 🛠️ Languages
 
-## 🌱 My Learning Goal
+| Language | Solutions |
+|:---:|:---:|
+| Python | **1** |
 
-I am currently focusing on:
+## 📂 Repository Structure
 
-* Improving **problem-solving skills**
-* Writing **clean and optimized code**
-* Understanding **time & space complexity**
-* Moving from **basic → intermediate → advanced** problem levels
-
----
-
-## 🤝 Contributions & Suggestions
-
-I **welcome suggestions** from experienced developers 🙌
-
-If you:
-
-* Find a better approach
-* Know a more optimized solution
-* Want to suggest advanced problems or topics
-
-Feel free to:
-
-* Open an **Issue**
-* Create a **Pull Request**
-* Drop suggestions in comments
-
-Your feedback will help me grow 🚀
+```
+📦 coding-solutions/
+├── leetcode/
+│   ├── easy/
+│   ├── medium/
+│   └── hard/
+├── hackerrank/
+├── codechef/
+└── gfg/
+```
 
 ---
 
-## 🛠 Technologies Used
+<div align="center">
 
-* HackerRank
-* Programming Languages:
+*Last updated: 2026-12-11* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
-  * Python
-
-
----
-
-## ⭐ Motivation
-
-> *Consistency beats talent when talent doesn’t practice.*
-
-I believe daily practice and community feedback will help me become a **better developer**.
-
----
-
-### 📌 Note
-
-This repository is continuously updated as I solve more problems.
-
-If this helps you, don’t forget to ⭐ star the repo!
-
-Happy Coding! 😊
+</div>
